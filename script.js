@@ -10,3 +10,17 @@ document.getElementById("helloBtn").addEventListener("click", function() {
 document.getElementById("menuBtn").addEventListener("click", function() {
   document.querySelector(".nav-links").classList.toggle("show");
 });
+
+let isDark = false;
+
+function changeColor() {
+  if (isDark == false) {
+    document.body.style.background = "#111";
+    document.body.style.color = "white";
+    isDark = true;
+  } else {
+    document.body.style.background = "white";
+    document.body.style.color = "black";
+    isDark = false;
+  }
+}
