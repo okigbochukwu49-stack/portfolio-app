@@ -1,7 +1,25 @@
-# My Portfolio Website
+# 💼 Portfolio App - Personal Portfolio Website
 
-My personal portfolio to showcase my skills, projects and experience as a Frontend Developer.
+My personal portfolio website to showcase my projects, skills, and contact information to clients and recruiters.
 
-Built with: HTML, CSS, JavaScript
+![Preview](screenshot.png)
 
-Live Demo: https://okigbochukwu49-stack.github.io/portfolio-app/
+## ✨ Features
+- About Me section
+- My Projects showcase
+- Skills section
+- Contact form
+- Fully responsive - works on phone & desktop
+
+## 🛠️ Built With
+- HTML
+- CSS
+- JavaScript
+
+## 🔗 Live Demo
+👉 https://okigbochukwu49-stack.github.io/portfolio-app/
+
+## 👨‍💻 Developer
+**Okigbo Jude Chukwuemeka**
+Frontend Developer | Warri, Nigeria
+📧 okigbochukwu49@gmail.com
